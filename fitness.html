@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitness — Sparkline</title>
+<meta name="description" content="Build training plans, read your recovery data, and get form feedback without a personal coach.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <span class="glyph">✦</span>
+      <span>Sparkline<small>Ways to use AI in life</small></span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="article.html">Students</a></li>
+      <li><a href="productivity.html">Productivity</a></li>
+      <li><a href="fitness.html" class="active">Fitness</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="index.html#about">About</a></li>
+    </ul>
+
+    <a href="index.html#subscribe" class="nav-cta">Get the newsletter</a>
+
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" id="navToggle">☰</button>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="article.html">Students</a>
+    <a href="productivity.html">Productivity</a>
+    <a href="fitness.html">Fitness</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="index.html#subscribe">Get the newsletter</a>
+  </div>
+</header>
+
+<main>
+
+  <div class="wrap article-header">
+    <nav class="breadcrumbs">
+      <a href="index.html">Home</a><span>/</span>
+      <span>Fitness</span>
+    </nav>
+
+    <span class="article-tag">Category · 28 guides</span>
+    <h1>Fitness</h1>
+    <p class="article-dek">Build training plans, read your recovery data, and get form feedback without a
+    personal coach. Guides here are about training smarter, not replacing your judgment.</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="post-grid">
+
+        <a href="article.html" class="post-card">
+          <div class="post-thumb" data-tag="Fitness"></div>
+          <div class="post-body">
+            <span class="post-meta">TRAINING · 7 MIN READ</span>
+            <h3>Reading your own recovery data without a coach</h3>
+            <p>What sleep, HRV, and soreness actually mean for tomorrow's workout — and how to ask better.</p>
+            <span class="post-link">Read the guide →</span>
+          </div>
+        </a>
+
+        <a href="#" class="post-card">
+          <div class="post-thumb" data-tag="Fitness"></div>
+          <div class="post-body">
+            <span class="post-meta">PROGRAMMING · COMING SOON</span>
+            <h3>Turning a race goal into a 12-week plan</h3>
+            <p>How to structure a build without overtraining in the first three weeks.</p>
+            <span class="post-link">Read the guide →</span>
+          </div>
+        </a>
+
+        <a href="#" class="post-card">
+          <div class="post-thumb" data-tag="Fitness"></div>
+          <div class="post-body">
+            <span class="post-meta">FORM CHECKS · COMING SOON</span>
+            <h3>Getting useful feedback on lift form from video</h3>
+            <p>What to film, how to prompt for it, and where AI feedback still falls short.</p>
+            <span class="post-link">Read the guide →</span>
+          </div>
+        </a>
+
+        <a href="#" class="post-card">
+          <div class="post-thumb" data-tag="Fitness"></div>
+          <div class="post-body">
+            <span class="post-meta">NUTRITION · COMING SOON</span>
+            <h3>Meal planning that survives a busy week</h3>
+            <p>A lightweight system for planning without tracking every gram.</p>
+            <span class="post-link">Read the guide →</span>
+          </div>
+        </a>
+
+        <a href="#" class="post-card">
+          <div class="post-thumb" data-tag="Fitness"></div>
+          <div class="post-body">
+            <span class="post-meta">RECOVERY · COMING SOON</span>
+            <h3>When to trust your readiness score, and when to ignore it</h3>
+            <p>Reading wearable data as one input, not the whole decision.</p>
+            <span class="post-link">Read the guide →</span>
+          </div>
+        </a>
+
+        <a href="#" class="post-card">
+          <div class="post-thumb" data-tag="Fitness"></div>
+          <div class="post-body">
+            <span class="post-meta">MOBILITY · COMING SOON</span>
+            <h3>Building a five-minute mobility routine that sticks</h3>
+            <p>Small, specific prompts for a routine you'll actually keep doing.</p>
+            <span class="post-link">Read the guide →</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="subscribe">
+    <div class="band-inner">
+      <div>
+        <h2>One useful spark a week, nothing else</h2>
+        <p>Short, practical, no hype. Unsubscribe whenever — we won't take it personally.</p>
+      </div>
+      <div>
+        <form class="subscribe-form" onsubmit="return false;">
+          <label for="email" class="sr-only" style="position:absolute;left:-9999px;">Email address</label>
+          <input id="email" type="email" placeholder="you@example.com" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="form-note">Sent Thursdays. No spam, ever.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="glyph">✦</span><span>Sparkline</span></a>
+        <p>A field guide to using AI well — in class, at work, at the gym, and in the hobbies you love. Written for people, not prompts.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="article.html">Students</a></li>
+          <li><a href="productivity.html">Productivity</a></li>
+          <li><a href="fitness.html">Fitness</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sparkline</h4>
+        <ul>
+          <li><a href="index.html#about">About us</a></li>
+          <li><a href="index.html#subscribe">Newsletter</a></li>
+          <li><a href="#">Write for us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="#">RSS feed</a></li>
+          <li><a href="#">X / Twitter</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Sparkline. All rights reserved.</span>
+      <span>Privacy · Terms</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const navToggle = document.getElementById('navToggle');
+  const mobileNav = document.getElementById('mobileNav');
+  navToggle.addEventListener('click', () => {
+    const isOpen = mobileNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+    navToggle.textContent = isOpen ? '✕' : '☰';
+  });
+</script>
+
+</body>
+</html>
