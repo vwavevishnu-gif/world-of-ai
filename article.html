@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turning a Messy Lecture Recording Into a Clean Study Sheet — Sparkline</title>
+<meta name="description" content="A repeatable workflow for transcribing, summarizing, and quizzing yourself before an exam.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <span class="glyph">✦</span>
+      <span>Sparkline<small>Ways to use AI in life</small></span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="article.html" class="active">Students</a></li>
+      <li><a href="article.html">Productivity</a></li>
+      <li><a href="article.html">Fitness</a></li>
+      <li><a href="article.html">Hobbies</a></li>
+      <li><a href="index.html#about">About</a></li>
+    </ul>
+
+    <a href="index.html#subscribe" class="nav-cta">Get the newsletter</a>
+
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" id="navToggle">☰</button>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="article.html">Students</a>
+    <a href="article.html">Productivity</a>
+    <a href="article.html">Fitness</a>
+    <a href="article.html">Hobbies</a>
+    <a href="index.html#subscribe">Get the newsletter</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ ARTICLE HEADER ============ -->
+  <div class="wrap article-header">
+    <nav class="breadcrumbs">
+      <a href="index.html">Home</a><span>/</span>
+      <a href="article.html">Students</a><span>/</span>
+      <span>Study Tools</span>
+    </nav>
+
+    <span class="article-tag">Students · Study Tools</span>
+    <h1>Turning a messy lecture recording into a clean study sheet</h1>
+    <p class="article-dek">A repeatable workflow for transcribing, summarizing, and quizzing yourself before an
+    exam — without spending your evening retyping notes.</p>
+
+    <div class="article-byline">
+      <div class="avatar">JM</div>
+      <div class="byline-meta">
+        <b>Written by Jordan Mills</b><br>
+        Published Aug 12, 2026 · 6 min read
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="article-cover" role="img" aria-label="Abstract illustration representing a study workflow"></div>
+  </div>
+
+  <!-- ============ ARTICLE BODY ============ -->
+  <div class="wrap article-layout">
+
+    <aside class="article-toc">
+      <h4>On this page</h4>
+      <ul>
+        <li><a href="#start">Before you record</a></li>
+        <li><a href="#transcribe">Get a clean transcript</a></li>
+        <li><a href="#summarize">Summarize by topic</a></li>
+        <li><a href="#quiz">Turn it into a quiz</a></li>
+        <li><a href="#pitfalls">Common pitfalls</a></li>
+      </ul>
+    </aside>
+
+    <article class="article-body">
+
+      <h2 id="start">Before you record</h2>
+      <p>The workflow below only works if the input is usable, so start with the recording itself. Sit near the
+      front, use your phone's voice memo app or a dedicated recorder, and say the date and topic out loud at the
+      start — that one habit makes every file searchable later without opening it.</p>
+      <p>You don't need special software. What matters is having <strong>one clean audio file per lecture</strong>,
+      named consistently, before you bring AI into the picture at all.</p>
+
+      <div class="callout">
+        <span class="glyph">✦</span>
+        <p><strong>Quick check</strong> Can you understand the recording at 1.5x speed with your eyes closed? If not, re-record closer to the front next time — no summarizer can rescue audio it can't parse.</p>
+      </div>
+
+      <h2 id="transcribe">Get a clean transcript</h2>
+      <p>Run the recording through a transcription tool first, rather than asking a chat assistant to listen and
+      summarize in one step. Separating these two jobs gives you a text record you can search, and it gives the
+      summarizing step something far more reliable to work from.</p>
+      <ul>
+        <li>Break long lectures into 20–30 minute chunks before uploading — most tools handle these more accurately than a full 90-minute file.</li>
+        <li>Skim the raw transcript once for obvious misheard terms, especially names and technical vocabulary.</li>
+        <li>Save the corrected transcript in the same folder as the audio, so both survive if one gets lost.</li>
+      </ul>
+
+      <div class="inline-figure">
+        <div class="frame" role="img" aria-label="Illustration of a transcript being organized into topic sections"></div>
+        <figcaption>A transcript split into topic chunks is easier to summarize accurately than one long block.</figcaption>
+      </div>
+
+      <h2 id="summarize">Summarize by topic, not by minute</h2>
+      <p>Instead of asking for "a summary of this lecture," ask for a summary organized around the two or three
+      ideas the professor actually built the lecture around. This produces something closer to a study sheet than
+      a recap, and it forces you to notice the structure of the material rather than just its sequence.</p>
+
+      <div class="pull-quote">
+        <p>Ask AI to summarize by what changed in your understanding, not by what was said in order.</p>
+        <cite>— a habit worth stealing from your best-organized classmate</cite>
+      </div>
+
+      <p>A prompt like <code>Group this transcript into the 3 core concepts and list the supporting examples under each</code>
+      tends to outperform a generic summary request, because it names the shape you actually want back.</p>
+
+      <h2 id="quiz">Turn it into a quiz</h2>
+      <p>Once you have a topic-based summary, ask for five to eight short-answer questions built only from that
+      material. Answer them from memory before checking — the act of retrieving the answer is what makes it stick,
+      not the act of reading the summary a second time.</p>
+      <ul>
+        <li>Mix in one or two questions that connect this lecture to a previous one, if your course builds cumulatively.</li>
+        <li>Regenerate the quiz the night before the exam with different questions from the same summary.</li>
+      </ul>
+
+      <h2 id="pitfalls">Common pitfalls</h2>
+      <p>The biggest risk in this workflow isn't accuracy — it's skipping the parts that make you think. Reading a
+      generated summary passively feels like studying but rarely produces the same recall as generating your own
+      quiz answers does. Treat the summary as a map, not the territory.</p>
+      <p>Second, watch for confidently wrong technical terms in transcripts, particularly in math- or jargon-heavy
+      courses. A five-minute read-through catches nearly all of these before they make it into your study sheet.</p>
+
+      <div class="tag-row">
+        <a href="#">Study Tools</a>
+        <a href="#">Note-Taking</a>
+        <a href="#">Exam Prep</a>
+        <a href="#">Transcription</a>
+      </div>
+
+      <div class="author-card">
+        <div class="avatar">JM</div>
+        <div>
+          <h4>Jordan Mills</h4>
+          <p>Jordan writes about study systems and productivity tools for Sparkline. Previously a teaching
+          assistant for four years, currently still color-coding everything.</p>
+        </div>
+      </div>
+
+    </article>
+  </div>
+
+  <!-- ============ RELATED POSTS ============ -->
+  <section class="related">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Keep reading</span>
+          <h2>More for students</h2>
+        </div>
+      </div>
+
+      <div class="post-grid">
+        <a href="article.html" class="post-card">
+          <div class="post-thumb" data-tag="Students"></div>
+          <div class="post-body">
+            <span class="post-meta">RESEARCH · 8 MIN READ</span>
+            <h3>A sane way to fact-check AI-assisted research</h3>
+            <p>The three-source rule and other habits that keep your citations honest.</p>
+            <span class="post-link">Read the guide →</span>
+          </div>
+        </a>
+        <a href="article.html" class="post-card">
+          <div class="post-thumb signal" data-tag="Students"></div>
+          <div class="post-body">
+            <span class="post-meta">WRITING · 6 MIN READ</span>
+            <h3>Getting essay feedback that doesn't just say "great job"</h3>
+            <p>Prompts that push back on structure and argument, not just grammar.</p>
+            <span class="post-link">Read the guide →</span>
+          </div>
+        </a>
+        <a href="article.html" class="post-card">
+          <div class="post-thumb" data-tag="Students"></div>
+          <div class="post-body">
+            <span class="post-meta">PLANNING · 5 MIN READ</span>
+            <h3>Building a revision timetable that survives week two</h3>
+            <p>A lightweight planning method that adapts when real life gets in the way.</p>
+            <span class="post-link">Read the guide →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand"><span class="glyph">✦</span><span>Sparkline</span></a>
+        <p>A field guide to using AI well — in class, at work, at the gym, and in the hobbies you love. Written for people, not prompts.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="article.html">Students</a></li>
+          <li><a href="article.html">Productivity</a></li>
+          <li><a href="article.html">Fitness</a></li>
+          <li><a href="article.html">Hobbies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Sparkline</h4>
+        <ul>
+          <li><a href="index.html#about">About us</a></li>
+          <li><a href="index.html#subscribe">Newsletter</a></li>
+          <li><a href="#">Write for us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="#">RSS feed</a></li>
+          <li><a href="#">X / Twitter</a></li>
+          <li><a href="#">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Sparkline. All rights reserved.</span>
+      <span>Privacy · Terms</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const navToggle = document.getElementById('navToggle');
+  const mobileNav = document.getElementById('mobileNav');
+  navToggle.addEventListener('click', () => {
+    const isOpen = mobileNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+    navToggle.textContent = isOpen ? '✕' : '☰';
+  });
+
+  // Highlight active TOC section on scroll
+  const sections = document.querySelectorAll('.article-body h2[id]');
+  const tocLinks = document.querySelectorAll('.article-toc a');
+  const setActive = () => {
+    let currentId = '';
+    sections.forEach(sec => {
+      if (sec.getBoundingClientRect().top < 140) currentId = sec.id;
+    });
+    tocLinks.forEach(link => {
+      link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+    });
+  };
+  document.addEventListener('scroll', setActive);
+  setActive();
+</script>
+
+</body>
+</html>
