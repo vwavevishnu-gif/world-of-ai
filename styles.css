@@ -602,6 +602,26 @@ footer{ padding:64px 0 40px; }
 .related{ padding-top:20px; }
 
 /* ==========================================================================
+   Dynamic article loader states
+   ========================================================================== */
+.is-hidden{ display:none !important; }
+.not-found{
+  max-width:60ch;
+  margin:0 auto;
+  padding:120px 28px 140px;
+  text-align:center;
+}
+.not-found .glyph-lg{
+  font-family:var(--font-display);
+  font-size:2.4rem;
+  color:var(--spark);
+  display:block;
+  margin-bottom:18px;
+}
+.not-found h1{ font-size:1.8rem; margin-bottom:12px; }
+.not-found p{ color:var(--paper-dim); margin-bottom:28px; }
+
+/* ==========================================================================
    Responsive
    ========================================================================== */
 @media (max-width: 980px){

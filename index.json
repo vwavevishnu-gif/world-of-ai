@@ -1,0 +1,27 @@
+{
+  "lecture-notes": "education",
+  "fact-check-research": "education",
+  "essay-feedback": "education",
+  "revision-timetable": "education",
+
+  "inbox-triage": "productivity",
+  "meeting-notes": "productivity",
+  "weekly-review": "productivity",
+  "small-automations": "productivity",
+  "email-drafting": "productivity",
+  "protect-deep-work": "productivity",
+
+  "recovery-data": "fitness",
+  "race-training-plan": "fitness",
+  "lift-form-feedback": "fitness",
+  "meal-planning": "fitness",
+  "readiness-score": "fitness",
+  "mobility-routine": "fitness",
+
+  "songwriting-practice": "hobbies",
+  "sourdough-starter": "hobbies",
+  "photo-critique": "hobbies",
+  "garden-planning": "hobbies",
+  "language-practice": "hobbies",
+  "woodworking-cutlist": "hobbies"
+}

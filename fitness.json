@@ -1,0 +1,91 @@
+{
+  "recovery-data": {
+    "title": "Reading your own recovery data without a coach",
+    "dek": "What sleep, HRV, and soreness actually mean for tomorrow's workout — and how to ask better.",
+    "category": "Fitness",
+    "categorySlug": "fitness",
+    "subtag": "Training",
+    "author": "Sam Okafor",
+    "authorInitials": "SO",
+    "authorBio": "Sam writes about training and recovery for Sparkline. Formerly a strength coach, still obsessive about sleep data.",
+    "date": "Aug 20, 2026",
+    "readTime": "7 min read",
+    "tags": ["Training", "Recovery", "Wearables"],
+    "bodyHTML": "<h2 id=\"context\">Data needs context, not just numbers</h2><p>A single HRV reading means almost nothing on its own. What matters is the trend against your own baseline over two to three weeks, not how today compares to a generic \"normal\" range.</p><h2 id=\"ask\">Asking better questions</h2><p>Instead of \"is my HRV good today,\" feed in a week of sleep, HRV, and resting heart rate and ask what pattern stands out — then decide what to do about it yourself.</p><div class=\"callout\"><span class=\"glyph\">✦</span><p><strong>One input, not the whole decision</strong> Treat recovery data as one signal alongside how you actually feel, not a verdict that overrides it.</p></div><h2 id=\"adjust\">Adjusting the workout, not skipping it</h2><p>Poor recovery data usually calls for a lighter session, not a skipped one — ask for a scaled version of the planned workout rather than defaulting to a rest day every time.</p>"
+  },
+
+  "race-training-plan": {
+    "title": "Turning a race goal into a 12-week plan",
+    "dek": "How to structure a build without overtraining in the first three weeks.",
+    "category": "Fitness",
+    "categorySlug": "fitness",
+    "subtag": "Programming",
+    "author": "Sam Okafor",
+    "authorInitials": "SO",
+    "authorBio": "Sam writes about training and recovery for Sparkline. Formerly a strength coach, still obsessive about sleep data.",
+    "date": "Aug 14, 2026",
+    "readTime": "6 min read",
+    "tags": ["Programming", "Running"],
+    "bodyHTML": "<h2 id=\"baseline\">Start from your current baseline</h2><p>Give an honest current weekly mileage and pace, not a goal number, when asking for a plan — plans built from aspirational numbers front-load injury risk.</p><h2 id=\"structure\">Structuring the build</h2><p>Ask for the plan in three-week blocks with a lighter recovery week built into every fourth week, rather than one long linear ramp.</p>"
+  },
+
+  "lift-form-feedback": {
+    "title": "Getting useful feedback on lift form from video",
+    "dek": "What to film, how to prompt for it, and where AI feedback still falls short.",
+    "category": "Fitness",
+    "categorySlug": "fitness",
+    "subtag": "Form Checks",
+    "author": "Sam Okafor",
+    "authorInitials": "SO",
+    "authorBio": "Sam writes about training and recovery for Sparkline. Formerly a strength coach, still obsessive about sleep data.",
+    "date": "Aug 6, 2026",
+    "readTime": "5 min read",
+    "tags": ["Form Checks", "Strength"],
+    "bodyHTML": "<h2 id=\"filming\">Film from the right angle</h2><p>Side-on for squats and deadlifts, front-on for anything with a lateral fault you're worried about — a single angle usually can't answer both.</p><h2 id=\"limits\">Where this still falls short</h2><p>Video feedback catches obvious bar path and depth issues but can't feel bar speed or grind — treat it as a second opinion, not a replacement for a coach on anything heavy.</p>"
+  },
+
+  "meal-planning": {
+    "title": "Meal planning that survives a busy week",
+    "dek": "A lightweight system for planning without tracking every gram.",
+    "category": "Fitness",
+    "categorySlug": "fitness",
+    "subtag": "Nutrition",
+    "author": "Sam Okafor",
+    "authorInitials": "SO",
+    "authorBio": "Sam writes about training and recovery for Sparkline. Formerly a strength coach, still obsessive about sleep data.",
+    "date": "Jul 28, 2026",
+    "readTime": "5 min read",
+    "tags": ["Nutrition", "Planning"],
+    "bodyHTML": "<h2 id=\"repeat\">Plan repeatable, not novel</h2><p>Ask for four dinners you can rotate weekly rather than seven new ones — repetition is what actually survives a busy week, novelty rarely does.</p><h2 id=\"list\">One shopping list, one prompt</h2><p>Generate the week's grocery list directly from the four meals, grouped by store section, so the plan turns into action in one step.</p>"
+  },
+
+  "readiness-score": {
+    "title": "When to trust your readiness score, and when to ignore it",
+    "dek": "Reading wearable data as one input, not the whole decision.",
+    "category": "Fitness",
+    "categorySlug": "fitness",
+    "subtag": "Recovery",
+    "author": "Sam Okafor",
+    "authorInitials": "SO",
+    "authorBio": "Sam writes about training and recovery for Sparkline. Formerly a strength coach, still obsessive about sleep data.",
+    "date": "Jul 18, 2026",
+    "readTime": "5 min read",
+    "tags": ["Recovery", "Wearables"],
+    "bodyHTML": "<h2 id=\"score\">The score is a summary, not a sensor</h2><p>Readiness scores compress several signals into one number — ask the underlying app or an assistant to break out sleep, strain, and HRV separately before trusting the summary.</p><h2 id=\"override\">When to override it</h2><p>A low score after a genuinely easy day is worth questioning rather than obeying — treat repeated mismatches as a sign to recalibrate, not a reason to stop checking.</p>"
+  },
+
+  "mobility-routine": {
+    "title": "Building a five-minute mobility routine that sticks",
+    "dek": "Small, specific prompts for a routine you'll actually keep doing.",
+    "category": "Fitness",
+    "categorySlug": "fitness",
+    "subtag": "Mobility",
+    "author": "Sam Okafor",
+    "authorInitials": "SO",
+    "authorBio": "Sam writes about training and recovery for Sparkline. Formerly a strength coach, still obsessive about sleep data.",
+    "date": "Jul 9, 2026",
+    "readTime": "4 min read",
+    "tags": ["Mobility", "Habits"],
+    "bodyHTML": "<h2 id=\"short\">Keep it shorter than you think</h2><p>Ask for five minutes targeting your specific tight spots, not a generic fifteen-minute full-body routine — the short one is the one you'll actually do daily.</p><h2 id=\"stack\">Stack it on an existing habit</h2><p>Attach it to something you already do every morning, like coffee brewing, so it doesn't need its own reminder.</p>"
+  }
+}

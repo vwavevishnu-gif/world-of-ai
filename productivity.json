@@ -1,0 +1,91 @@
+{
+  "inbox-triage": {
+    "title": "The inbox triage system that actually holds up",
+    "dek": "Three rules and one prompt template for getting to zero without losing anything important.",
+    "category": "Productivity",
+    "categorySlug": "productivity",
+    "subtag": "Workflows",
+    "author": "Priya Nathan",
+    "authorInitials": "PN",
+    "authorBio": "Priya covers workflows and automation for Sparkline. She has closed her inbox at 5pm every day for two years running.",
+    "date": "Aug 18, 2026",
+    "readTime": "5 min read",
+    "tags": ["Workflows", "Email", "Automation"],
+    "bodyHTML": "<h2 id=\"three-rules\">Three rules before you touch AI</h2><p>Triage breaks down when the rules are fuzzy, so fix those first: every email gets one of three outcomes — reply now, defer with a date, or archive. No maybes, no starred-for-later pile that never gets revisited.</p><h2 id=\"template\">The triage prompt</h2><p>Paste the day's unread subject lines and first lines into a single prompt and ask for a sort into the three buckets above, with a one-line reason for anything marked \"reply now.\" You stay the decision-maker; the model just does the sorting.</p><div class=\"callout\"><span class=\"glyph\">✦</span><p><strong>Keep it short</strong> If the sort takes longer to read than the inbox would have taken to skim, the prompt is doing too much. Trim it back to sorting only.</p></div><h2 id=\"drafts\">Letting it draft the easy replies</h2><p>For anything that's a scheduling confirmation, a quick yes/no, or a status update, ask for a draft reply in your own voice, then edit rather than write from scratch. Save the from-scratch writing for anything with actual judgment calls in it.</p><h2 id=\"maintain\">Keeping it working after week one</h2><p>Revisit the three rules monthly. If you notice yourself starring things again, that's a sign one of the three buckets needs a clearer definition, not a sign you need a fourth bucket.</p>"
+  },
+
+  "meeting-notes": {
+    "title": "Meeting notes nobody has to write again",
+    "dek": "Set up an automatic summary-and-action-item pipeline in under ten minutes.",
+    "category": "Productivity",
+    "categorySlug": "productivity",
+    "subtag": "Meetings",
+    "author": "Priya Nathan",
+    "authorInitials": "PN",
+    "authorBio": "Priya covers workflows and automation for Sparkline. She has closed her inbox at 5pm every day for two years running.",
+    "date": "Aug 10, 2026",
+    "readTime": "5 min read",
+    "tags": ["Meetings", "Automation"],
+    "bodyHTML": "<h2 id=\"record\">Record with consent, every time</h2><p>Ask before you record, every meeting, no exceptions — it takes five seconds and keeps the whole system trustworthy.</p><h2 id=\"pipeline\">The three-part summary</h2><p>Ask for exactly three sections back: decisions made, action items with owners, and open questions. Anything that doesn't fit one of those three gets left out of the summary on purpose.</p><h2 id=\"send\">Sending it without extra work</h2><p>Have the summary drafted as an email reply-all within minutes of the meeting ending, while it's still fresh enough for you to catch anything the summary missed.</p>"
+  },
+
+  "weekly-review": {
+    "title": "Building a weekly review that takes ten minutes",
+    "dek": "A short template for closing out the week and walking into Monday with a plan.",
+    "category": "Productivity",
+    "categorySlug": "productivity",
+    "subtag": "Planning",
+    "author": "Priya Nathan",
+    "authorInitials": "PN",
+    "authorBio": "Priya covers workflows and automation for Sparkline. She has closed her inbox at 5pm every day for two years running.",
+    "date": "Jul 30, 2026",
+    "readTime": "4 min read",
+    "tags": ["Planning", "Reflection"],
+    "bodyHTML": "<h2 id=\"template\">Four questions, nothing more</h2><p>What shipped, what slipped, what surprised you, and what's the one priority for next week. Answer in bullet points, not paragraphs.</p><h2 id=\"ai-part\">Where AI actually helps</h2><p>Feed it your calendar and task list from the week and ask it to draft the first pass of \"what shipped\" — you edit for accuracy, which is faster than writing from a blank page.</p>"
+  },
+
+  "small-automations": {
+    "title": "Three small automations worth setting up this week",
+    "dek": "Low-effort, high-payoff tasks to hand off — no coding required.",
+    "category": "Productivity",
+    "categorySlug": "productivity",
+    "subtag": "Automation",
+    "author": "Priya Nathan",
+    "authorInitials": "PN",
+    "authorBio": "Priya covers workflows and automation for Sparkline. She has closed her inbox at 5pm every day for two years running.",
+    "date": "Jul 22, 2026",
+    "readTime": "5 min read",
+    "tags": ["Automation", "Tools"],
+    "bodyHTML": "<h2 id=\"receipts\">Sorting receipts automatically</h2><p>Forward receipts to a dedicated inbox and let a rule extract vendor, amount, and date into a running sheet.</p><h2 id=\"followups\">Flagging emails that need a follow-up</h2><p>A simple rule that flags any sent email with no reply after three business days saves the manual mental tracking.</p><h2 id=\"scheduling\">Pre-filling recurring status updates</h2><p>Have a draft status update generated every Friday morning from your closed tasks, ready for you to send, not write.</p>"
+  },
+
+  "email-drafting": {
+    "title": "Drafting emails you'd actually send",
+    "dek": "Getting past generic AI phrasing so replies still sound like you.",
+    "category": "Productivity",
+    "categorySlug": "productivity",
+    "subtag": "Writing",
+    "author": "Priya Nathan",
+    "authorInitials": "PN",
+    "authorBio": "Priya covers workflows and automation for Sparkline. She has closed her inbox at 5pm every day for two years running.",
+    "date": "Jul 14, 2026",
+    "readTime": "4 min read",
+    "tags": ["Writing", "Email"],
+    "bodyHTML": "<h2 id=\"samples\">Feed it your own samples first</h2><p>Paste three emails you've actually sent before asking for a draft — it gives the model something concrete to match instead of guessing at a generic \"professional tone.\"</p><h2 id=\"edit\">Edit for what you'd cut</h2><p>AI drafts tend to over-explain. Read your draft back and cut anything you wouldn't say out loud to the person.</p>"
+  },
+
+  "protect-deep-work": {
+    "title": "Using AI to protect deep work, not interrupt it",
+    "dek": "Setting boundaries so your tools stay assistants, not distractions.",
+    "category": "Productivity",
+    "categorySlug": "productivity",
+    "subtag": "Focus",
+    "author": "Priya Nathan",
+    "authorInitials": "PN",
+    "authorBio": "Priya covers workflows and automation for Sparkline. She has closed her inbox at 5pm every day for two years running.",
+    "date": "Jul 8, 2026",
+    "readTime": "5 min read",
+    "tags": ["Focus", "Boundaries"],
+    "bodyHTML": "<h2 id=\"batching\">Batch the back-and-forth</h2><p>Save AI-assisted tasks for a defined block instead of interleaving them with deep work — switching modes is the real cost, not the tool itself.</p><h2 id=\"notifications\">Turn off mid-task suggestions</h2><p>Anything that surfaces suggestions while you're mid-thought is worth disabling during focus blocks, even if it slows down other tasks slightly.</p>"
+  }
+}

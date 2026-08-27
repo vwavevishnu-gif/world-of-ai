@@ -1,0 +1,91 @@
+{
+  "songwriting-practice": {
+    "title": "Using AI as a practice partner for songwriting",
+    "dek": "How to get useful, honest feedback on a rough draft without it writing the song for you.",
+    "category": "Hobbies",
+    "categorySlug": "hobbies",
+    "subtag": "Making",
+    "author": "Lena Voss",
+    "authorInitials": "LV",
+    "authorBio": "Lena writes about creative practice for Sparkline. She's released two EPs and still gets nervous about bridges.",
+    "date": "Aug 22, 2026",
+    "readTime": "4 min read",
+    "tags": ["Making", "Music", "Feedback"],
+    "bodyHTML": "<h2 id=\"boundary\">Set the boundary before you start</h2><p>Decide up front that AI is giving feedback, not writing lines — that single rule keeps the song yours and keeps the tool useful instead of tempting.</p><h2 id=\"prompts\">Prompts that give real critique</h2><p>Ask specifically: where does the energy drop, where does a rhyme feel forced, which line would a listener not remember. Generic \"what do you think\" invites generic praise.</p><div class=\"callout\"><span class=\"glyph\">✦</span><p><strong>Keep the draft messy</strong> Share the rough version, not a cleaned-up one — feedback on a polished draft tends to be about polish, not structure.</p></div><h2 id=\"use\">Using the notes</h2><p>Take the structural notes seriously and ignore any rewritten lines it offers — write your own replacement once you understand what wasn't working.</p>"
+  },
+
+  "sourdough-starter": {
+    "title": "Debugging a sourdough starter that won't rise",
+    "dek": "Working through hydration, temperature, and timing questions step by step.",
+    "category": "Hobbies",
+    "categorySlug": "hobbies",
+    "subtag": "Baking",
+    "author": "Lena Voss",
+    "authorInitials": "LV",
+    "authorBio": "Lena writes about creative practice for Sparkline. She's released two EPs and still gets nervous about bridges.",
+    "date": "Aug 15, 2026",
+    "readTime": "5 min read",
+    "tags": ["Baking", "Troubleshooting"],
+    "bodyHTML": "<h2 id=\"symptoms\">Describe symptoms precisely</h2><p>\"It's not rising\" is too vague — note exact hours since feeding, hydration percentage, and room temperature so the diagnosis has something to work with.</p><h2 id=\"temp\">Temperature is the usual culprit</h2><p>Most sluggish starters trace back to a room that's cooler than assumed — ask for a feeding schedule adjusted to your actual measured temperature, not a generic one.</p>"
+  },
+
+  "photo-critique": {
+    "title": "Getting honest critique on your photos",
+    "dek": "Prompts that push past \"great shot!\" into composition and light.",
+    "category": "Hobbies",
+    "categorySlug": "hobbies",
+    "subtag": "Photography",
+    "author": "Lena Voss",
+    "authorInitials": "LV",
+    "authorBio": "Lena writes about creative practice for Sparkline. She's released two EPs and still gets nervous about bridges.",
+    "date": "Aug 3, 2026",
+    "readTime": "4 min read",
+    "tags": ["Photography", "Feedback"],
+    "bodyHTML": "<h2 id=\"specific\">Ask about one element at a time</h2><p>Separate questions about composition, light, and focus get sharper answers than one open-ended \"how's this photo.\"</p><h2 id=\"compare\">Compare against your own best work</h2><p>Share a shot you're proud of alongside the new one and ask what's different — it's a more useful baseline than an abstract standard.</p>"
+  },
+
+  "garden-planning": {
+    "title": "Planning a garden bed around your actual climate",
+    "dek": "Turning a rough sketch and a zip code into a planting schedule.",
+    "category": "Hobbies",
+    "categorySlug": "hobbies",
+    "subtag": "Gardening",
+    "author": "Lena Voss",
+    "authorInitials": "LV",
+    "authorBio": "Lena writes about creative practice for Sparkline. She's released two EPs and still gets nervous about bridges.",
+    "date": "Jul 25, 2026",
+    "readTime": "5 min read",
+    "tags": ["Gardening", "Planning"],
+    "bodyHTML": "<h2 id=\"zone\">Start from your zone, not a generic guide</h2><p>Give your actual frost dates and hardiness zone before asking what to plant — generic planting calendars are wrong often enough to matter.</p><h2 id=\"schedule\">Building the schedule</h2><p>Ask for a month-by-month schedule for the specific bed size and sun exposure you have, not a general vegetable list.</p>"
+  },
+
+  "language-practice": {
+    "title": "Practicing conversation without a native speaker on hand",
+    "dek": "Setting up drills that correct you without making the mistakes disappear.",
+    "category": "Hobbies",
+    "categorySlug": "hobbies",
+    "subtag": "Language",
+    "author": "Lena Voss",
+    "authorInitials": "LV",
+    "authorBio": "Lena writes about creative practice for Sparkline. She's released two EPs and still gets nervous about bridges.",
+    "date": "Jul 16, 2026",
+    "readTime": "5 min read",
+    "tags": ["Language", "Practice"],
+    "bodyHTML": "<h2 id=\"correct\">Ask to be corrected, not rescued</h2><p>Explicitly request corrections after each response rather than a conversation partner that just goes along with broken grammar to keep things flowing.</p><h2 id=\"level\">Match the difficulty to your level</h2><p>Give your actual proficiency level up front so the vocabulary used stays a stretch, not a wall.</p>"
+  },
+
+  "woodworking-cutlist": {
+    "title": "Turning a rough sketch into a cut list",
+    "dek": "Getting from an idea on a napkin to real dimensions and a shopping list.",
+    "category": "Hobbies",
+    "categorySlug": "hobbies",
+    "subtag": "Woodworking",
+    "author": "Lena Voss",
+    "authorInitials": "LV",
+    "authorBio": "Lena writes about creative practice for Sparkline. She's released two EPs and still gets nervous about bridges.",
+    "date": "Jul 5, 2026",
+    "readTime": "5 min read",
+    "tags": ["Woodworking", "Planning"],
+    "bodyHTML": "<h2 id=\"dimensions\">Nail down dimensions first</h2><p>Give the overall size constraint you're building to before asking for a cut list — everything else follows from that one number.</p><h2 id=\"waste\">Checking for wasted material</h2><p>Ask for the cut list optimized against standard board lengths, then double-check the math yourself before buying — a miscount here is an expensive mistake.</p>"
+  }
+}

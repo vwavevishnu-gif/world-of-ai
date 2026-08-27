@@ -1,0 +1,61 @@
+{
+  "lecture-notes": {
+    "title": "Turning a messy lecture recording into a clean study sheet",
+    "dek": "A repeatable workflow for transcribing, summarizing, and quizzing yourself before an exam — without spending your evening retyping notes.",
+    "category": "Students",
+    "categorySlug": "article",
+    "subtag": "Study Tools",
+    "author": "Jordan Mills",
+    "authorInitials": "JM",
+    "authorBio": "Jordan writes about study systems and productivity tools for Sparkline. Previously a teaching assistant for four years, currently still color-coding everything.",
+    "date": "Aug 12, 2026",
+    "readTime": "6 min read",
+    "tags": ["Study Tools", "Note-Taking", "Exam Prep", "Transcription"],
+    "bodyHTML": "<h2 id=\"start\">Before you record</h2><p>The workflow below only works if the input is usable, so start with the recording itself. Sit near the front, use your phone's voice memo app or a dedicated recorder, and say the date and topic out loud at the start — that one habit makes every file searchable later without opening it.</p><p>You don't need special software. What matters is having <strong>one clean audio file per lecture</strong>, named consistently, before you bring AI into the picture at all.</p><div class=\"callout\"><span class=\"glyph\">✦</span><p><strong>Quick check</strong> Can you understand the recording at 1.5x speed with your eyes closed? If not, re-record closer to the front next time — no summarizer can rescue audio it can't parse.</p></div><h2 id=\"transcribe\">Get a clean transcript</h2><p>Run the recording through a transcription tool first, rather than asking a chat assistant to listen and summarize in one step. Separating these two jobs gives you a text record you can search, and it gives the summarizing step something far more reliable to work from.</p><ul><li>Break long lectures into 20–30 minute chunks before uploading — most tools handle these more accurately than a full 90-minute file.</li><li>Skim the raw transcript once for obvious misheard terms, especially names and technical vocabulary.</li><li>Save the corrected transcript in the same folder as the audio, so both survive if one gets lost.</li></ul><div class=\"inline-figure\"><div class=\"frame\" role=\"img\" aria-label=\"Illustration of a transcript being organized into topic sections\"></div><figcaption>A transcript split into topic chunks is easier to summarize accurately than one long block.</figcaption></div><h2 id=\"summarize\">Summarize by topic, not by minute</h2><p>Instead of asking for \"a summary of this lecture,\" ask for a summary organized around the two or three ideas the professor actually built the lecture around. This produces something closer to a study sheet than a recap, and it forces you to notice the structure of the material rather than just its sequence.</p><div class=\"pull-quote\"><p>Ask AI to summarize by what changed in your understanding, not by what was said in order.</p><cite>— a habit worth stealing from your best-organized classmate</cite></div><p>A prompt like <code>Group this transcript into the 3 core concepts and list the supporting examples under each</code> tends to outperform a generic summary request, because it names the shape you actually want back.</p><h2 id=\"quiz\">Turn it into a quiz</h2><p>Once you have a topic-based summary, ask for five to eight short-answer questions built only from that material. Answer them from memory before checking — the act of retrieving the answer is what makes it stick, not the act of reading the summary a second time.</p><ul><li>Mix in one or two questions that connect this lecture to a previous one, if your course builds cumulatively.</li><li>Regenerate the quiz the night before the exam with different questions from the same summary.</li></ul><h2 id=\"pitfalls\">Common pitfalls</h2><p>The biggest risk in this workflow isn't accuracy — it's skipping the parts that make you think. Reading a generated summary passively feels like studying but rarely produces the same recall as generating your own quiz answers does. Treat the summary as a map, not the territory.</p><p>Second, watch for confidently wrong technical terms in transcripts, particularly in math- or jargon-heavy courses. A five-minute read-through catches nearly all of these before they make it into your study sheet.</p>"
+  },
+
+  "fact-check-research": {
+    "title": "A sane way to fact-check AI-assisted research",
+    "dek": "The three-source rule and other habits that keep your citations honest.",
+    "category": "Students",
+    "categorySlug": "article",
+    "subtag": "Research",
+    "author": "Jordan Mills",
+    "authorInitials": "JM",
+    "authorBio": "Jordan writes about study systems and productivity tools for Sparkline. Previously a teaching assistant for four years, currently still color-coding everything.",
+    "date": "Aug 5, 2026",
+    "readTime": "8 min read",
+    "tags": ["Research", "Citations", "Fact-Checking"],
+    "bodyHTML": "<h2 id=\"why\">Why AI-assisted research needs a second pass</h2><p>AI is fast at surfacing claims and slow at telling you which ones it's sure about. Treat every fact it hands you as a lead, not a citation, until you've traced it back to a primary source yourself.</p><h2 id=\"rule\">The three-source rule</h2><p>Before a claim goes in your paper, find it independently in at least three sources — ideally including one primary source such as a study, transcript, or dataset rather than a summary of one.</p><ul><li>If you can only find it in one place, treat it as unconfirmed.</li><li>If sources disagree, note the disagreement rather than picking the most convenient number.</li></ul><h2 id=\"citations\">Keeping citations honest</h2><p>Ask your AI tool to show its source for any statistic, then open the source yourself before citing it. A surprising number of confidently stated numbers don't survive this step.</p>"
+  },
+
+  "essay-feedback": {
+    "title": "Getting essay feedback that doesn't just say \"great job\"",
+    "dek": "Prompts that push back on structure and argument, not just grammar.",
+    "category": "Students",
+    "categorySlug": "article",
+    "subtag": "Writing",
+    "author": "Jordan Mills",
+    "authorInitials": "JM",
+    "authorBio": "Jordan writes about study systems and productivity tools for Sparkline. Previously a teaching assistant for four years, currently still color-coding everything.",
+    "date": "Jul 29, 2026",
+    "readTime": "6 min read",
+    "tags": ["Writing", "Feedback", "Essays"],
+    "bodyHTML": "<h2 id=\"problem\">The problem with generic feedback</h2><p>Ask for \"feedback on my essay\" and most tools default to praise and light grammar notes. You need to ask for the kind of pushback a strict professor would give.</p><h2 id=\"prompts\">Prompts that get real critique</h2><ul><li>\"What is the weakest paragraph in this essay, and why?\"</li><li>\"Where does my argument assume something I haven't proven?\"</li><li>\"Rewrite my thesis to be more specific and arguable.\"</li></ul><h2 id=\"use-it\">Using the feedback well</h2><p>Address the structural notes before the sentence-level ones — a stronger argument makes the grammar pass much shorter.</p>"
+  },
+
+  "revision-timetable": {
+    "title": "Building a revision timetable that survives week two",
+    "dek": "A lightweight planning method that adapts when real life gets in the way.",
+    "category": "Students",
+    "categorySlug": "article",
+    "subtag": "Planning",
+    "author": "Jordan Mills",
+    "authorInitials": "JM",
+    "authorBio": "Jordan writes about study systems and productivity tools for Sparkline. Previously a teaching assistant for four years, currently still color-coding everything.",
+    "date": "Jul 20, 2026",
+    "readTime": "5 min read",
+    "tags": ["Planning", "Exam Prep"],
+    "bodyHTML": "<h2 id=\"why-fail\">Why most timetables fall apart</h2><p>Most revision plans assume a perfect week. Build slack in from day one instead of trying to catch up later.</p><h2 id=\"method\">A plan that flexes</h2><p>Block subjects, not exact hours, and ask AI to regenerate the week's plan every Sunday based on what actually got covered — not what was originally scheduled.</p>"
+  }
+}
